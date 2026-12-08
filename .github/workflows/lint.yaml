@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false # Don't persist credentials to avoid accidental pushes.
 
       - name: Action lint
-        uses: chainguard-actions/reviewdog-action-actionlint@0602ac37872ada67179eb140f5681dd3cf063efc # v1.85.0
+        uses: chainguard-actions/reviewdog-action-actionlint@198af3463c066f6f4c532172c9e79a6b8359859d # v1.85.0
 
   spacing:
     name: Spacing
