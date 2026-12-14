@@ -6,7 +6,7 @@ require (
 	github.com/google/go-containerregistry v0.22.1
 	github.com/sigstore/policy-controller v0.15.1
 	go.uber.org/zap v1.28.0
-	k8s.io/apimachinery v0.37.3
+	k8s.io/apimachinery v0.37.4
 	knative.dev/pkg v0.0.0-20261106011441-a8ce7f3f6f84
 	sigs.k8s.io/yaml v1.6.0
 )
@@ -241,7 +241,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.61.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
