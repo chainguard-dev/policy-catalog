@@ -87,7 +87,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false # Don't persist credentials to avoid accidental pushes.
-      - uses: chainguard-dev/actions/trailing-space@c66754a60e304cf975e46082140547262fbe76f4 # v1.8.4
+      - uses: chainguard-dev/actions/trailing-space@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
       - uses: chainguard-dev/actions/eof-newline@c66754a60e304cf975e46082140547262fbe76f4 # v1.8.4
 
   donotsubmit:
